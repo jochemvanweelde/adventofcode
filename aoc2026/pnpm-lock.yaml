@@ -14,9 +14,15 @@ importers:
       aocrunner:
         specifier: ^1.10.0
         version: 1.10.0
+      esbuild:
+        specifier: ^0.15.18
+        version: 0.15.18
       prettier:
         specifier: ^2.8.0
         version: 2.8.8
+      typescript:
+        specifier: 6.0.3
+        version: 6.0.3
 
 packages:
 
@@ -508,6 +514,11 @@ packages:
   typescript@4.9.5:
     resolution: {integrity: sha512-1FXk9E2Hm+QzZQ7z+McJiHL4NW1F2EzMu9Nq9i3zAaGqibafqYwCVU6WyWAuyQRRzOlxou8xZSyXLEN8oKj24g==}
     engines: {node: '>=4.2.0'}
+    hasBin: true
+
+  typescript@6.0.3:
+    resolution: {integrity: sha512-y2TvuxSZPDyQakkFRPZHKFm+KKVqIisdg9/CZwm9ftvKXLP8NRWj38/ODjNbr43SsoXqNuAisEf1GdCxqWcdBw==}
+    engines: {node: '>=14.17'}
     hasBin: true
 
   universalify@0.2.0:
@@ -1012,6 +1023,8 @@ snapshots:
   tslib@2.9.1: {}
 
   typescript@4.9.5: {}
+
+  typescript@6.0.3: {}
 
   universalify@0.2.0: {}
 
