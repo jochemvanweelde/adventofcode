@@ -5,16 +5,16 @@
   "days": [
     {
       "part1": {
-        "solved": false,
-        "result": null,
+        "solved": true,
+        "result": "82169685",
         "attempts": [],
-        "time": null
+        "time": 0.392
       },
       "part2": {
-        "solved": false,
-        "result": null,
+        "solved": true,
+        "result": "201179790",
         "attempts": [],
-        "time": null
+        "time": 0.196125
       }
     },
     {
