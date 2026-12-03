@@ -29,3 +29,11 @@
  *     import { myUtil } from '../utils'
  *
  */
+
+export function parseGrid(
+  input: string,
+  rowSplit = "\n",
+  colSplit = "",
+): string[][] {
+  return input.split(rowSplit).map((row) => row.split(colSplit));
+}
